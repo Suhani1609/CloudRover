@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🔥 CloudRover
 
 Cloud-Based Fire & Gas Detection Robot
@@ -121,3 +122,4 @@ Autonomous navigation
 🏆 Hackathon Challenge
 
 Smart Cities / Disaster Management / Industrial Safety
+>>>>>>> origin/main
